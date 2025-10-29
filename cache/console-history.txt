@@ -1,0 +1,63 @@
+console.log("Đã chuyển 25 MTK!");
+await tx.wait();
+const tx = await token.transfer(recipientAddress, ethers.parseEther("25"));
+const recipientAddress = "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC";
+const token = await ethers.getContractAt("MyERC20Token", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+console.log("Chuyển thành công!");
+await tx.wait();
+const tx = await token.transfer(recipientAddress, amount);
+console.log(`Đang chuyển ${ethers.formatEther(amount)} MTK đến ${recipientAddress}...`);
+const amount = ethers.parseEther("150");
+onst amount = ethers.parseEther("150");
+const recipientAddress = "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC";
+const tx = await token.transfer(recipient.address, amount);
+const token = await ethers.getContractAt("MyERconst amount = ethers.parseEther("100");
+const [owner, recipient] = await ethers.getSigners();
+const amount = ethers.parseEther("100");
+const [owner, recipient] = await ethers.getSignersconst token = await ethers.getContractAt("MyER
+const amount = ethers.parseEther("100");
+C20Token", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+console.log(`Đang chuyển ${ethers.formatEther(amount)} MHT từ Owner đến Recipient...`);
+const amount = ethers.parseEther("100");
+C20Token", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const [owner, recipient] = await ethers.getSignersconst token = await ethers.getContractAt("MyER
+console.log(`Đang chuyển ${ethers.formatEther(amount)} MHT từ Owner đến Recipient...`);
+const tx = await token.transfer(recipient.address, amount);
+console.log(`Đang chuyển ${ethers.formatEther(amount)} MHT từ Owner đến Recipient...`);
+console.log(`Số dư Recipient (trước): ${ethers.formatEther(await token.balanceOf(recipient.address))} MHT`);
+console.log(`Số dư Owner (trước): ${ethers.formatEther(await token.balanceOf(owner.address))} MHT`);
+console.log("TransferFrom thành công!");
+await transferTx.wait();
+const transferTx = await token.connect(spender).transferFrom(owner.address, recipient.address, amountToTransfer);
+);
+  amountToTransfer
+  recipient.address,
+const transferTx = await token.connect(spender).tr  owner.address,
+console.log("Spender đang thực hiện transferFrom...");
+console.log("Approve thành công!");
+await approveTx.wait();
+const approveTx = await token.approve(spender.address, amountToApprove);
+console.log("Owner đang approve...");
+const amountToTransfer = ethers.parseEther("50");
+const amountToApprove = ethers.parseEther("100");
+const token = await ethers.getContractAt("MyERC20Token", contractAddress);
+const contractAddress = "0x5fbdb2315678afecb367f032d93f642f64180aa3";
+const [owner, spender, recipient] = await ethers.getSigners();
+const contractAddress = "0x5fbdb2315678afecb367f032d93f642f64180aa3";const token = await ethers.getCountToTransfer = ethers.parseEther("50");
+const [owner, spender, recipient] = await ethers.getSigners();
+);
+  amountToTransfer
+  recipient.address,
+const transferTx = await token.connect(spender).tr  owner.address,
+console.log("Ap
+const approvawait approveTx.wait();
+console.log("Owner đang approve...");
+const amountToApprove = ethers.parseEther("100");
+const token = await ethers.getContractAt("MyERC20Token", contractAddress);
+const contractAddress = "0x5fbdb2315678afecb367f032d93f642f64180aa3";
+const [owner, spender, recipient] = await ethers.getSigners();
+0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC
+0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+const transferTx = await token.connect(spender).transferFrom(  owner.address,      // from: Chuyển từ ai  recipient.address,  // to: Chuyển đến ai  amountToTransfer    // amount: Số lượng);
+console.log(`Spender ${spender.address} đang chuyển 50 token từ ${owner.address} đến ${recipient.address}`);
+const [owner, spender, recipient] = await ethers.getSigners();
